@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nirajan Magrati • Portfolio</title>
+  <meta name="description" content="Portfolio of Nirajan Magrati — developer, student, and builder. Projects, experience, resume, and contact." />
+  <meta name="author" content="Nirajan Magrati" />
+  <meta property="og:title" content="Nirajan Magrati • Portfolio" />
+  <meta property="og:description" content="Projects, experience, resume, and contact." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/og-image.png" />
+  <link rel="icon" href="assets/img/favicon.png" />
+  <link rel="preload" href="assets/css/style.css" as="style" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" role="banner">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#hero" aria-label="Home">NM</a>
+      <button id="themeToggle" class="btn btn-ghost" aria-label="Toggle theme">🌙</button>
+      <button id="navToggle" class="btn btn-ghost nav-toggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation">☰</button>
+      <ul id="navMenu" class="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="assets/Nirajan_Magrati_Resume.pdf" target="_blank" rel="noopener">Résumé</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="hero" class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1 class="title">Nirajan <span class="accent">Magrati</span></h1>
+        <p class="subtitle">Full‑stack developer in training • CPA/CPP @ Seneca • Game dev enthusiast</p>
+        <div class="hero-cta">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        </div>
+        <ul class="social">
+          <li><a href="https://github.com/your-username" aria-label="GitHub">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/nirajanmagrati/" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="mailto:your@email.com" aria-label="Email">Email</a></li>
+        </ul>
+      </div>
+      <div class="hero-illustration" aria-hidden="true">
+        <img src="assets/img/portrait.png" alt="" />
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section container">
+      <h2>About</h2>
+      <p>
+        I'm a hands‑on developer who loves building practical apps and learning by shipping.
+        At Seneca, I focus on C++, web development, and systems programming. I also tinker with game dev concepts in my spare time.
+      </p>
+      <p>
+        I'm currently seeking internships and junior roles where I can contribute across the stack — from database design and APIs to UI polish and performance.
+      </p>
+      <div class="about-cards">
+        <article class="card">
+          <h3>What I do</h3>
+          <ul>
+            <li>Full‑stack web (Node/Express, EJS, PostgreSQL/MongoDB)</li>
+            <li>Modern frontend (HTML/CSS/JS)</li>
+            <li>C++ OOP & data structures</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>What I value</h3>
+          <ul>
+            <li>Clarity and reliability</li>
+            <li>Good docs and tests</li>
+            <li>Accessible, responsive UI</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Currently learning</h3>
+          <ul>
+            <li>Next.js + Prisma</li>
+            <li>Docker basics</li>
+            <li>Game dev patterns</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section container">
+      <h2>Skills</h2>
+      <div class="skills-grid" role="list" aria-label="Skill list">
+        <div class="skill" role="listitem">C++</div>
+        <div class="skill" role="listitem">JavaScript</div>
+        <div class="skill" role="listitem">Node.js</div>
+        <div class="skill" role="listitem">Express</div>
+        <div class="skill" role="listitem">PostgreSQL</div>
+        <div class="skill" role="listitem">MongoDB</div>
+        <div class="skill" role="listitem">HTML</div>
+        <div class="skill" role="listitem">CSS</div>
+        <div class="skill" role="listitem">EJS</div>
+        <div class="skill" role="listitem">Git</div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section container">
+      <h2>Projects</h2>
+      <div class="filters">
+        <button class="chip is-active" data-filter="all">All</button>
+        <button class="chip" data-filter="web">Web</button>
+        <button class="chip" data-filter="cpp">C++</button>
+        <button class="chip" data-filter="game">Game Dev</button>
+      </div>
+      <div id="projectGrid" class="project-grid" aria-live="polite"></div>
+      <template id="projectCardTpl">
+        <article class="project-card">
+          <img class="project-thumb" src="" alt="" />
+          <div class="project-body">
+            <h3 class="project-title"></h3>
+            <p class="project-desc"></p>
+            <ul class="tag-list"></ul>
+            <div class="project-actions">
+              <a class="btn btn-small btn-ghost" target="_blank" rel="noopener" data-action="demo">Live</a>
+              <a class="btn btn-small" target="_blank" rel="noopener" data-action="code">Code</a>
+              <button class="btn btn-small btn-ghost" data-action="more" aria-haspopup="dialog" aria-controls="projectDialog">More</button>
+            </div>
+          </div>
+        </article>
+      </template>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section container">
+      <h2>Experience</h2>
+      <div class="timeline" aria-label="Experience timeline">
+        <article class="t-item">
+          <div class="t-meta">2024 — Present</div>
+          <div class="t-content">
+            <h3>Student Developer • Seneca</h3>
+            <p>Built course assignments and small apps using C++, Node/Express, and PostgreSQL. Practiced clean architecture and testing.</p>
+          </div>
+        </article>
+        <article class="t-item">
+          <div class="t-meta">2023 — 2024</div>
+          <div class="t-content">
+            <h3>Part‑time • Hospitality</h3>
+            <p>Customer service, speed, and consistency. Learned to communicate under pressure and own outcomes.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section container">
+      <h2>Education</h2>
+      <ul class="list">
+        <li><strong>Seneca Polytechnic</strong> — Computer Programming (CPP) / Computer Programming & Analysis (CPA)</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <p>Want to chat about an opportunity or collaboration? Send me a note — I’ll get back to you.</p>
+      <form id="contactForm" action="https://formspree.io/f/your-id" method="POST">
+        <div class="grid-2">
+          <label> Name
+            <input name="name" required autocomplete="name" />
+          </label>
+          <label> Email
+            <input type="email" name="email" required autocomplete="email" />
+          </label>
+        </div>
+        <label> Subject
+          <input name="subject" required />
+        </label>
+        <label> Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button class="btn" type="submit">Send</button>
+        <p id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <dialog id="projectDialog" class="project-dialog" aria-labelledby="dialogTitle">
+      <article class="dialog-body">
+        <h3 id="dialogTitle"></h3>
+        <p id="dialogDesc"></p>
+        <ul id="dialogMeta" class="tag-list"></ul>
+        <div class="dialog-actions">
+          <button class="btn btn-ghost" id="dialogClose">Close</button>
+        </div>
+      </article>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Nirajan Magrati. All rights reserved.</p>
+      <a href="#hero" class="to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

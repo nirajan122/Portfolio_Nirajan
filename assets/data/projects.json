@@ -1,0 +1,61 @@
+[
+  {
+    "title": "Bike Rental Website",
+    "description": "End\u2011to\u2011end web app: Tailwind + EJS views, REST API, and Postgres for data.",
+    "long": "A coursework project that showcases MVC structure, authentication, and CRUD operations with Sequelize. Deployed on Vercel/Render.",
+    "tags": [
+      "web",
+      "node",
+      "postgres"
+    ],
+    "category": "web",
+    "demo": "https://example.com/bike-rental",
+    "code": "https://github.com/your-username/bike-rental",
+    "image": "assets/img/proj-bike.png",
+    "imageAlt": "Bike Rental Website screenshot"
+  },
+  {
+    "title": "C++ Shopping Cart (OCCI)",
+    "description": "CLI shopping cart interfacing with Oracle DB via OCCI.",
+    "long": "Implements product catalog, cart operations, persistence, and input validation. Focus on RAII and Rule of Three/Five.",
+    "tags": [
+      "cpp",
+      "cli",
+      "oracle"
+    ],
+    "category": "cpp",
+    "demo": "",
+    "code": "https://github.com/your-username/occi-cart",
+    "image": "assets/img/proj-cpp.png",
+    "imageAlt": "Terminal screenshot of C++ app"
+  },
+  {
+    "title": "LiveFit \u2014 Fitness Tracker",
+    "description": "React/Node prototype with basic tracking and charts.",
+    "long": "Experiment with component composition, REST APIs, and client\u2011side charts. Includes user auth and profile.",
+    "tags": [
+      "web",
+      "react",
+      "mongo"
+    ],
+    "category": "web",
+    "demo": "https://example.com/livefit",
+    "code": "https://github.com/your-username/livefit",
+    "image": "assets/img/proj-livefit.png",
+    "imageAlt": "LiveFit app UI"
+  },
+  {
+    "title": "2D Platformer Prototype",
+    "description": "Game dev testbed implementing movement, collisions, and simple AI.",
+    "long": "Built to explore game loops, physics, and state machines. Assets are placeholder sprites.",
+    "tags": [
+      "game",
+      "js"
+    ],
+    "category": "game",
+    "demo": "https://example.com/platformer",
+    "code": "https://github.com/your-username/platformer",
+    "image": "assets/img/proj-game.png",
+    "imageAlt": "2D platformer scene"
+  }
+]
